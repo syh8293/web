@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>책 백만쪽 읽기 기록</title>
+  <title>책 십만쪽 읽기 기록</title>
   <style>
     :root { --primary: #2f6fed; --edit: #f39c12; --delete: #e74c3c; --bg: #f7f7f5; }
     body {
@@ -59,7 +59,7 @@
 </head>
 <body>
 
-  <header><h1>책 백만쪽 읽기</h1></header>
+  <header><h1>책 십만쪽 읽기</h1></header>
 
   <div id="input-container">
     <div class="card" id="inputCard">
@@ -83,9 +83,9 @@
   <div id="scroll-area">
     <!-- 그래프 카드 -->
     <div class="card">
-      <div id="percent-val" class="percent-text">0.000%</div>
+      <div id="percent-val" class="percent-text">0.00%</div>
       <div class="progress-wrapper"><div id="progress-bar"></div></div>
-      <div id="total-text" style="text-align:center; font-size:0.8rem; margin-top:8px; color:#666;">누적 0p / 1,000,000p</div>
+      <div id="total-text" style="text-align:center; font-size:0.8rem; margin-top:8px; color:#666;">누적 0p / 100,000p</div>
     </div>
 
     <!-- 완독한 책 카드 -->
@@ -100,7 +100,7 @@
   </div>
 
   <script>
-    const TARGET = 1000000;
+    const TARGET = 100000;
     let entries = JSON.parse(localStorage.getItem('readingEntries') || '[]');
     let editIndex = -1;
 
